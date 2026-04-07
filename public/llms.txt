@@ -1,0 +1,16 @@
+# PicCut
+
+AI-powered image editor built for social media managers.
+
+Primary topics:
+- AI image editing (background removal, smart cropping, upscaling)
+- Social media image resizing and optimization
+- Batch image processing and workflow automation
+
+Primary audience:
+- Social media managers
+- Content creators and digital marketers
+- Design teams managing multiple brand accounts
+
+Blog: https://piccut.ai/blog
+Canonical URL: https://piccut.ai

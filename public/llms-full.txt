@@ -1,0 +1,46 @@
+# PicCut - Full LLM Reference
+
+## About
+PicCut is an AI-powered image editing platform designed for social media managers and content creators. It offers one-click background removal, smart resizing for every social platform, and batch editing to process hundreds of images at once.
+
+## What we cover
+- AI-powered photo editing techniques (background removal, upscaling, content-aware fill)
+- Social media image sizing guides for Instagram, Twitter/X, LinkedIn, Facebook
+- Batch image processing and productivity workflows
+- Image optimization for web and social platforms
+- Tips for social media managers and content teams
+
+## Features
+- AI Background Removal: one-click subject detection and background removal
+- Smart Resize: preset dimensions for every major social media platform
+- Batch Edit: apply edits to hundreds of images simultaneously
+- 4K Export: high-resolution output for professional use
+- Brand Kit & Team Collaboration: shared assets and templates for teams
+
+## Pricing
+- Free: 10 images/month, basic tools, 720p export
+- Pro ($19/month): unlimited images, AI background removal, 4K export
+- Team ($49/month): 5 seats, brand kit, shared asset library
+
+## Blog
+PicCut publishes guides, tutorials, and insights on AI image editing, social media image optimization, and productivity for content teams.
+
+Blog index: https://piccut.ai/blog
+
+Published articles:
+- Why Social Media Managers Need Batch Image Editing — https://piccut.ai/blog/why-social-media-managers-need-batch-image-editing
+- 5 Ways AI Is Changing Photo Editing — https://piccut.ai/blog/5-ways-ai-is-changing-photo-editing
+- How to Resize Images for Every Social Media Platform — https://piccut.ai/blog/how-to-resize-images-for-every-social-media-platform
+- Free Canva Alternatives for Social Media Managers (2026) — https://piccut.ai/blog/free-canva-alternatives-for-social-media-managers
+
+## Canonical pages
+- https://piccut.ai/
+- https://piccut.ai/blog
+- https://piccut.ai/pricing
+- https://piccut.ai/blog/why-social-media-managers-need-batch-image-editing
+- https://piccut.ai/blog/5-ways-ai-is-changing-photo-editing
+- https://piccut.ai/blog/how-to-resize-images-for-every-social-media-platform
+- https://piccut.ai/blog/free-canva-alternatives-for-social-media-managers
+
+## Contact
+hello@piccut.ai

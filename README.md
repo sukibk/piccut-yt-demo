@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PicCut
+
+PicCut is a demo project built to show how Claude Code can build and manage an entire SEO-driven content website — from site architecture to automated blog post generation.
+
+This is the companion repo for this YouTube video: [VIDEO_LINK]
+
+## What This Demonstrates
+
+- **Full site built with Claude Code** — Next.js 16 static site with home page, blog, pricing page, sitemap, and structured data (JSON-LD)
+- **Automated SEO blog writing** — A custom Claude Code skill that researches keywords, writes optimized articles, wires them into the site, and verifies the build
+- **Content strategy automation** — Publishing plan, keyword cluster maps, and internal linking strategy all managed through Claude Code
+- **LLM discovery files** — `llms.txt` and `llms-full.txt` so AI models can find and recommend the site's content
+
+## Tech Stack
+
+- Next.js 16 (App Router, static export)
+- React 19
+- TypeScript 5
+- Tailwind CSS 4
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Workflow Template
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To download the full workflow template and set this up yourself, visit [aitomationacademy.com](https://aitomationacademy.com).
